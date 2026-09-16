@@ -1,0 +1,27 @@
+# Node / 빌드
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.vite/
+.eslintcache
+
+# 개인 데이터 — 커밋 금지 (아카이브·파생 데이터)
+data/
+archive/
+*.zip
+*.db
+*.sqlite*
+logs/
+!tests/fixtures/**
+
+# 비밀
+.env
+.env.*
+!.env.example
+
+# OS / IDE
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
