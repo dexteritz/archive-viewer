@@ -5,8 +5,8 @@ X(구 Twitter) 데이터 아카이브 zip을 넣으면 **인터넷 없이, 브�
 - 저장소 https://github.com/Dolmaeng/archive-viewer · MIT
 
 ## 상태
-- M0 계획 중(2026-09-17). 코드 없음. 다음: 질의응답 마무리(Q1) → 계획·작업 목록 → M1 스파이크
-- 확정/미정 항목 `docs/spec/01-requirements.md` §9
+- M0 계획 완료(2026-09-17). 코드 없음. 다음: M1 스파이크(Node 설치 · 단일 파일 빌드 · zip 파싱 · 한계 측정)
+- 확정/미정 항목 `docs/spec/01-requirements.md` §9 · 진행 `docs/spec/03-tasks.md`
 
 ## 핵심 원칙 (요약)
 - 실행 시 네트워크 요청 0. 입력은 아카이브 zip과 브라우저뿐 → `docs/spec/00-constitution.md`
@@ -19,8 +19,8 @@ X(구 Twitter) 데이터 아카이브 zip을 넣으면 **인터넷 없이, 브�
 |---|---|
 | `docs/spec/00-constitution.md` | 헌장(불변 원칙) |
 | `docs/spec/01-requirements.md` | 요구사항 명세(SRS) |
-| `docs/spec/02-plan.md` | 구현 계획(작성 예정) |
-| `docs/spec/03-tasks.md` | 작업 목록·완료 기준(작성 예정) |
+| `docs/spec/02-plan.md` | 구현 계획(산출물·모듈·데이터 흐름·마일스톤·테스트) |
+| `docs/spec/03-tasks.md` | 작업 목록·완료 기준 |
 | `docs/adr/` | 아키텍처 결정 기록 |
 | `docs/log/` | 작업 로그(일자별) |
 | `docs/learn/` | 조사·학습 노트(아카이브 포맷 등) |
