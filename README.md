@@ -2,7 +2,7 @@
 
 X(구 Twitter) 데이터 아카이브 zip을 넣으면 **인터넷 없이, 브라우저만으로** 과거 타임라인을 X 웹 UI와 거의 같은 모습으로 보여주는 개인용 뷰어.
 
-- 저장소 https://github.com/Dolmaeng/archive-viewer · MIT
+- 저장소 https://github.com/dexteritz/archive-viewer · MIT
 
 ## 상태
 - M0 계획 완료(2026-09-17). 코드 없음. 다음: M1 스파이크(Node 설치 · 단일 파일 빌드 · zip 파싱 · 한계 측정)
